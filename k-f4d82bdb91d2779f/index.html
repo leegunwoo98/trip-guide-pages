@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>가고시마 골프 여행 가이드 (2027.01.14–01.17)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f4f7f9;
+      --foreground: #172026;
+      --card: #ffffff;
+      --secondary: #f2f5f7;
+      --muted: #eef2f5;
+      --muted-foreground: #5b6772;
+      --border: #dfe6ec;
+      --primary: #1b6b54;
+      --primary-foreground: #ffffff;
+      --accent-surface: #ecfdf5;
+      --success: #15803d;
+      --warning-surface: #fff7ed;
+      --warning-foreground: #9a3412;
+      --code-background: #eef2f5;
+      --radius: 12px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--foreground, #172026);
+      font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+    }
+    a {
+      color: var(--primary, #1b6b54);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 16px 14px calc(32px + env(safe-area-inset-bottom, 0px));
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--card, #ffffff);
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: var(--radius, 12px);
+      padding: 16px;
+    }
+    .title-block h1 {
+      margin: 0 0 4px 0;
+      font-size: 18px;
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      color: var(--muted-foreground, #5b6772);
+      font-size: 12.5px;
+    }
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 7px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border, #dfe6ec);
+      background: var(--secondary, #f2f5f7);
+      color: var(--foreground, #172026);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      text-decoration: none;
+      font-family: inherit;
+      line-height: 1.2;
+    }
+    .btn:hover {
+      filter: brightness(0.97);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--primary, #1b6b54);
+      border-color: var(--primary, #1b6b54);
+      color: var(--primary-foreground, #ffffff);
+    }
+    .btn-sm {
+      padding: 5px 9px;
+      font-size: 12px;
+      border-radius: 7px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--card, #ffffff);
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: var(--radius, 12px);
+      padding: 8px;
+    }
+    .tab-btn {
+      flex: 0 1 auto;
+      padding: 7px 11px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted-foreground, #5b6772);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--primary, #1b6b54);
+      color: var(--primary-foreground, #ffffff);
+    }
+    .panel {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .panel.active,
+    .wrap.show-all .panel {
+      display: flex;
+    }
+    .print-heading {
+      display: none;
+      margin: 8px 0 2px 0;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary, #1b6b54);
+      border-bottom: 1px solid var(--border, #dfe6ec);
+      padding-bottom: 4px;
+    }
+    .wrap.show-all .print-heading {
+      display: block;
+    }
+    .card {
+      background: var(--card, #ffffff);
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: var(--radius, 12px);
+      padding: 16px;
+      break-inside: avoid;
+    }
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .badge-ok {
+      background: var(--accent-surface, #ecfdf5);
+      color: var(--success, #15803d);
+    }
+    .badge-warn {
+      background: var(--warning-surface, #fff7ed);
+      color: var(--warning-foreground, #9a3412);
+    }
+    .badge-muted {
+      background: var(--secondary, #f2f5f7);
+      color: var(--muted-foreground, #5b6772);
+    }
+    .callout {
+      background: var(--warning-surface, #fff7ed);
+      color: var(--warning-foreground, #9a3412);
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: var(--radius, 12px);
+      padding: 16px;
+      font-size: 13px;
+    }
+    .callout strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13.5px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .place-item {
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: 10px;
+      background: var(--secondary, #f2f5f7);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      justify-content: space-between;
+    }
+    .place-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .place-sub {
+      font-size: 12px;
+      color: var(--muted-foreground, #5b6772);
+    }
+    .chip-row, .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    code {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      background: var(--code-background);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: var(--foreground);
+    }
+    .copy-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border, #dfe6ec);
+      background: var(--code-background, #eef2f5);
+      color: var(--foreground, #172026);
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+    .copy-chip .copy-tag {
+      font-family: var(--font-sans, sans-serif);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--primary, #1b6b54);
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 540px;
+    }
+    th, td {
+      padding: 8px 8px;
+      border-bottom: 1px solid var(--border, #dfe6ec);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted-foreground, #5b6772);
+      font-weight: 700;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    td:first-child {
+      white-space: nowrap;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .cost-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .cost-box {
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: 10px;
+      background: var(--secondary, #f2f5f7);
+      padding: 10px 12px;
+    }
+    .cost-label {
+      font-size: 11.5px;
+      color: var(--muted-foreground, #5b6772);
+    }
+    .cost-val {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .step-card {
+      border: 1px solid var(--border, #dfe6ec);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: var(--secondary, #f2f5f7);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .step-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .time-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--primary, #1b6b54);
+      color: var(--primary-foreground, #ffffff);
+      font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .step-title {
+      font-weight: 700;
+      font-size: 14px;
+      margin-left: 6px;
+    }
+    .step-desc {
+      font-size: 13px;
+      color: var(--foreground, #172026);
+    }
+    .muted {
+      color: var(--muted-foreground, #5b6772);
+      font-size: 12px;
+    }
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background: var(--secondary, #f2f5f7);
+      border: 1px solid var(--border, #dfe6ec);
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .check-item input[type="checkbox"] {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary, #1b6b54);
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+    .check-item.checked span {
+      text-decoration: line-through;
+      color: var(--muted-foreground, #5b6772);
+    }
+    .kv-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 12px;
+      font-size: 13px;
+    }
+    .kv-label {
+      font-size: 11.5px;
+      color: var(--muted-foreground, #5b6772);
+    }
+    .kv-value {
+      font-weight: 600;
+    }
+    @media (max-width: 600px) {
+      .wrap {
+        padding: 10px 10px calc(24px + env(safe-area-inset-bottom, 0px));
+      }
+      .grid-2, .grid-3, .kv-list {
+        grid-template-columns: 1fr;
+      }
+      .cost-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .topbar, .card {
+        padding: 13px;
+      }
+      .tab-btn {
+        padding: 6px 9px;
+        font-size: 12px;
+      }
+    }
+    @media print {
+      html, body {
+        background: #ffffff !important;
+      }
+      .wrap {
+        max-width: none;
+        padding: 0;
+      }
+      .tabs, .top-actions, .copy-tag {
+        display: none !important;
+      }
+      .panel {
+        display: flex !important;
+      }
+      .print-heading {
+        display: block !important;
+      }
+      .card, .step-card, .place-item {
+        break-inside: avoid;
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="app">
+    <header class="topbar">
+      <div class="title-block">
+        <h1>가고시마 골프 여행 가이드</h1>
+        <div class="meta-row">
+          <span>2027.01.14(목) – 01.17(일) (3박 4일)</span>
+          <span>·</span>
+          <span>성인 4명 · 골프백 4 · 캐리어 2</span>
+          <span>·</span>
+          <span>LEE GUNWOO · KIM HYUNJOO · YU JINHEE · BAE JEONGSUN</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="btn" id="toggleAllBtn" aria-pressed="false">전체 펼치기</button>
+        <button type="button" class="btn btn-primary" id="printBtn">인쇄 / PDF 저장</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="여행 안내 섹션">
+      <button type="button" class="tab-btn" role="tab" data-tab="overview" aria-selected="true">한눈에</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="day1" aria-selected="false">Day 1 (1/14 목)</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="day2" aria-selected="false">Day 2 (1/15 금)</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="day3" aria-selected="false">Day 3 (1/16 토)</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="day4" aria-selected="false">Day 4 (1/17 일)</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="dining" aria-selected="false">저녁·온천</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="checklist" aria-selected="false">체크리스트</button>
+    </nav>
+
+    <!-- 한눈에 -->
+    <section class="panel active" id="panel-overview" data-panel="overview">
+      <h2 class="print-heading">1. 한눈에 보기 · 핵심 장소 &amp; 예약번호</h2>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">핵심 장소 바로가기 (구글맵 · 내비 전화 · 복사)</h3>
+          <span class="badge badge-ok">오프라인 열람 가능</span>
+        </div>
+        <div class="grid-3">
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>숙소 · 오바마카이소 무조</span><span class="badge badge-ok">3박</span></div>
+              <div class="place-sub">하야토초 오바마 236-1 (하야토니시IC 3분 · 체크인 15:00 / 아웃 10:00)</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%B5%9C%E6%B5%B7%E8%8D%98%20%E7%84%A1%E5%B8%B8%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E9%9A%BC%E4%BA%BA%E7%94%BA%E5%B0%8F%E6%B5%9C236-1" target="_blank" rel="noopener">구글맵</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=31.7346%2C130.6904" target="_blank" rel="noopener">좌표 핀</a>
+              <a class="btn btn-sm" href="tel:0992989977">099-298-9977</a>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>버젯 렌터카 공항점</span><span class="badge badge-ok">확정</span></div>
+              <div class="place-sub">신형 알파드 7인승(WBS) · 도착·수하물 후 매장 전화 송영</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%BB%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%BA%97%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E6%BA%9D%E8%BE%BA%E7%94%BA%E9%BA%931377-1" target="_blank" rel="noopener">구글맵</a>
+              <a class="btn btn-sm" href="tel:0995583543">0995-58-3543</a>
+              <button type="button" class="copy-chip" data-copy="42 805 050*50">맵코드 42 805 050*50 <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>1/15(금) 공항36CC</span><span class="badge badge-ok">09:38</span></div>
+              <div class="place-sub">빌라 29분 · 공항 코스 OUT · 온천 있음 · 취소료 없음</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E7%A9%BA%E6%B8%AF36%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E6%A8%AA%E5%B7%9D%E7%94%BA%E4%B8%8B%E3%83%8E%E9%AB%98%E6%9D%BE1023" target="_blank" rel="noopener">구글맵</a>
+              <a class="btn btn-sm" href="tel:0995721081">0995-72-1081</a>
+              <button type="button" class="copy-chip" data-copy="012d9eba">012d9eba <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>1/16(토) 다카마키CC</span><span class="badge badge-ok">10:00</span></div>
+              <div class="place-sub">빌라 27분 · OUT · 온천+사우나 · 무료취소 1/8까지</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E9%AB%98%E7%89%A7%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E5%A7%B6%E8%89%AF%E5%B8%82%E8%92%B2%E7%94%9F%E7%94%BA%E4%B9%85%E6%9C%AB2489-1" target="_blank" rel="noopener">구글맵</a>
+              <a class="btn btn-sm" href="tel:0995521603">0995-52-1603</a>
+              <button type="button" class="copy-chip" data-copy="012d9ca8">012d9ca8 <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>1/17(일) 가고시마국제GC</span><span class="badge badge-warn">07:00 9홀</span></div>
+              <div class="place-sub">빌라 14분 · 공항 15분 · 샤워만(¥330) · 18홀 취소 대기</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%9B%BD%E9%9A%9B%E3%82%B4%E3%83%AB%E3%83%95%E5%80%B6%E6%A5%BD%E9%83%A8%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E5%A7%B6%E8%89%AF%E5%B8%82%E5%8A%A0%E6%B2%BB%E6%9C%A8%E7%94%BA%E5%B0%8F%E5%B1%B1%E7%94%B05732" target="_blank" rel="noopener">구글맵</a>
+              <a class="btn btn-sm" href="tel:0995631101">0995-63-1101</a>
+              <button type="button" class="copy-chip" data-copy="012d9dfb">012d9dfb <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>항공 · 가고시마 공항</span><span class="badge badge-ok">7C1823</span></div>
+              <div class="place-sub">가는 편 1/14 인천 T1 12:40 → 14:15 · 오는 편 1/17 ~15:00(미정)</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB" target="_blank" rel="noopener">국제선</a>
+              <button type="button" class="copy-chip" data-copy="HJZLUX">PNR HJZLUX <span class="copy-tag">복사</span></button>
+              <button type="button" class="copy-chip" data-copy="146319057">차량 146319057 <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">확정 예약 요약</h3>
+          <span class="muted">요금 원화 환산 기준: ¥1 ≈ ₩8.4</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>구분</th>
+                <th>일정 · 내용</th>
+                <th>예약번호 · 결제</th>
+                <th>요금</th>
+                <th>무료 취소</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>항공(가는 편)</strong></td>
+                <td>제주항공 <strong>7C1823</strong> · 1/14(목) 인천 T1 12:40 → 가고시마 14:15 (B737-800 · 기내식 없음)</td>
+                <td>PNR <strong>HJZLUX</strong> · 항공권 806-3927036818~821</td>
+                <td>—</td>
+                <td>항공사 규정</td>
+              </tr>
+              <tr>
+                <td><strong>항공(오는 편)</strong></td>
+                <td>1/17(일) 15:00 전후 가고시마 출발 예정</td>
+                <td>미정 (확정 시 반영)</td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td><strong>숙소(3박)</strong></td>
+                <td>오바마카이소 무조 · 140㎡ 독채(침실2·욕실1·주방·세탁기 · 직원/식사/온천 없음)</td>
+                <td>체크인 15:00 / 아웃 10:00</td>
+                <td>—</td>
+                <td>별도 약관</td>
+              </tr>
+              <tr>
+                <td><strong>렌터카</strong></td>
+                <td>버젯 신형 알파드 7인승 지정(WBS · 금연 · 1/14 15:00 ~ 1/17 13:00)</td>
+                <td><strong>146319057</strong> · 현장 카드결제</td>
+                <td>총 ¥59,130<br><span class="muted">(CDW+NOC+ETC카드)</span></td>
+                <td><strong>1/7(목)까지</strong></td>
+              </tr>
+              <tr>
+                <td><strong>1/15 골프</strong></td>
+                <td>공항36CC 공항 코스 OUT <strong>09:38</strong> · 18홀 셀프(GPS 카트)</td>
+                <td><strong>012d9eba</strong> · 현장 결제</td>
+                <td>1인 <strong>¥7,980</strong><br><span class="muted">(¥1,100 식사권 포함)</span></td>
+                <td><strong>취소료 없음</strong></td>
+              </tr>
+              <tr>
+                <td><strong>1/16 골프</strong></td>
+                <td>가고시마 다카마키CC OUT <strong>10:00</strong> · 18홀 셀프(점심 휴식 포함)</td>
+                <td><strong>012d9ca8</strong> · 현장 결제</td>
+                <td>1인 <strong>¥14,550</strong><br><span class="muted">(점심 별도)</span></td>
+                <td><strong>1/8(금)까지</strong><br><span class="muted">(1/9~ 팀 ¥5,000)</span></td>
+              </tr>
+              <tr>
+                <td><strong>1/17 골프</strong></td>
+                <td>가고시마국제GC OUT <strong>07:00</strong> · 조조 9홀 셀프(18홀 스루 대기)</td>
+                <td><strong>012d9dfb</strong> · 현장 결제</td>
+                <td>1인 <strong>¥4,980</strong><br><span class="muted">(점심 별도 · 샤워 ¥330)</span></td>
+                <td><strong>1/9(토)까지</strong><br><span class="muted">(1/10~ 팀 ¥5,000)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">1인 예상 현장 결제 합계 (항공 · 숙소 · 식사 · 주유 별도)</h3>
+        </div>
+        <div class="cost-grid">
+          <div class="cost-box">
+            <div class="cost-label">골프 3일 그린피 합계</div>
+            <div class="cost-val">¥27,510</div>
+          </div>
+          <div class="cost-box">
+            <div class="cost-label">렌터카 1/4 분담 (ETC 포함)</div>
+            <div class="cost-val">¥14,783</div>
+          </div>
+          <div class="cost-box">
+            <div class="cost-label">1인 합계 (엔화)</div>
+            <div class="cost-val">약 ¥42,293</div>
+          </div>
+          <div class="cost-box">
+            <div class="cost-label">1인 합계 (원화 참고)</div>
+            <div class="cost-val">약 ₩355,000</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Day 1 -->
+    <section class="panel" id="panel-day1" data-panel="day1">
+      <h2 class="print-heading">2. Day 1 · 1/14(목) — 입국 · 렌터카 인수 · 체크인</h2>
+      <div class="callout">
+        <strong>공항 도착 후 바로 해야 할 일 (버젯 송영 규칙)</strong>
+        버젯 공항 송영은 사전 예약제가 아닙니다. 수하물과 골프백을 찾자마자 매장(0995-58-3543)으로 전화해 호출한 뒤 3번 출구 앞 빨간 깃발 승강장으로 이동하세요. (예약 시각 15:00 기준 1시간 이상 무연락 시 취소 처리 주의)
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Day 1 · 1/14(목) 타임라인</h3>
+          <span class="badge badge-ok">인천 → 가고시마 → 빌라</span>
+        </div>
+        <div class="timeline">
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">12:40 → 14:15</span><span class="step-title">제주항공 7C1823 인천 T1 출발 · 가고시마 국제선 도착</span></div>
+              <button type="button" class="copy-chip" data-copy="HJZLUX">PNR HJZLUX <span class="copy-tag">복사</span></button>
+            </div>
+            <div class="step-desc">보잉 737-800 일반석(Y) · 기내식 불포함 · 항공권 806-3927036818~821 (제주항공 웹사이트 온라인 체크인 가능). 입국 수속 및 골프백 4·캐리어 2 수령.</div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E9%9A%9B%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB" target="_blank" rel="noopener">가고시마 공항 국제선 구글맵</a>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">15:00</span><span class="step-title">버젯 렌터카 가고시마공항점 인수 (신형 알파드 7인승)</span></div>
+              <button type="button" class="copy-chip" data-copy="146319057">예약 146319057 <span class="copy-tag">복사</span></button>
+            </div>
+            <div class="step-desc">수령 후 매장 전화 → 국제선 3번 출구 20m 앞 빨간 깃발 송영 승강장에서 셔틀(약 5분) 탑승. 총 ¥59,130 현장 신용카드 결제 (면책보상+NOC+ETC카드 ¥330 포함). <strong>짐이 많아 운전자만 먼저 셔틀로 차를 받아 국제선 앞으로 픽업 오는 것을 권장합니다.</strong></div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%BB%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%BA%97%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E6%BA%9D%E8%BE%BA%E7%94%BA%E9%BA%931377-1" target="_blank" rel="noopener">버젯 공항점 구글맵</a>
+              <a class="btn btn-sm" href="tel:0995583543">송영 전화 0995-58-3543</a>
+              <button type="button" class="copy-chip" data-copy="42 805 050*50">맵코드 42 805 050*50 <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">15:20~</span><span class="step-title">마트 장보기 → 숙소 오바마카이소 무조 체크인</span></div>
+              <span class="badge badge-muted">공항 → 빌라 약 15~17분</span>
+            </div>
+            <div class="step-desc">가지키·하야토 인근 마트(차 5~10분)에서 물·간식·아침거리 장보기 후 15:00 이후 체크인. 빌라는 140㎡ 오션뷰 독채이며 무료 주차 가능(직원·온천·식사 없음).</div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%B5%9C%E6%B5%B7%E8%8D%98%20%E7%84%A1%E5%B8%B8%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E9%9A%BC%E4%BA%BA%E7%94%BA%E5%B0%8F%E6%B5%9C236-1" target="_blank" rel="noopener">숙소 구글맵</a>
+              <a class="btn btn-sm" href="tel:0992989977">전화 099-298-9977</a>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">17:40~</span><span class="step-title">사쿠라지마 일몰 감상 → 저녁 식사</span></div>
+              <span class="badge badge-warn">식당 미정</span>
+            </div>
+            <div class="step-desc">빌라 앞에서 사쿠라지마 일몰 감상 후 고쿠부 방면(차 19분) 이동. 국분 시로야마 공원 야경 들른 뒤 오덴노 테노히라 또는 미야마 혼포 고쿠부점에서 식사 후 가볍게 바 반 들르기(23시경 픽업, 다음 날 08:20 출발).</div>
+            <div class="action-row">
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E5%88%86%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92%20%E9%9C%A7%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener">국분 시로야마 공원</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E5%88%86%E4%B8%AD%E5%A4%AE3%E4%B8%81%E7%9B%AE%20%E9%9C%A7%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener">국분 중앙 3초메</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Day 2 -->
+    <section class="panel" id="panel-day2" data-panel="day2">
+      <h2 class="print-heading">3. Day 2 · 1/15(금) — 공항36CC 라운드 · 온천 · 저녁</h2>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Day 2 · 1/15(금) 타임라인 — 공항36CC</h3>
+          <span class="badge badge-ok">예약 012d9eba · 동반자 등록 완료</span>
+        </div>
+        <div class="timeline">
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">08:20 → 09:00</span><span class="step-title">숙소 출발 · 공항36CC 도착 및 체크인</span></div>
+              <span class="badge badge-muted">빌라 → 29분</span>
+            </div>
+            <div class="step-desc">동반자 3명 영문명 사전 등록 완료(여권 사본/원본 신분 확인 대비 지참 권장). 300야드 연습장 이용 가능. 재킷 규정 없음.</div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E7%A9%BA%E6%B8%AF36%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E6%A8%AA%E5%B7%9D%E7%94%BA%E4%B8%8B%E3%83%8E%E9%AB%98%E6%9D%BE1023" target="_blank" rel="noopener">공항36CC 구글맵</a>
+              <a class="btn btn-sm" href="tel:0995721081">전화 0995-72-1081</a>
+              <button type="button" class="copy-chip" data-copy="012d9eba">012d9eba <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">09:38</span><span class="step-title">공항 코스 전반(OUT) 티오프 (18홀 셀프)</span></div>
+              <span class="badge badge-ok">1인 ¥7,980 (식사권 ¥1,100)</span>
+            </div>
+            <div class="step-desc">GPS 카트 내비 장착(페어웨이 카트 진입 불가). 약 11:50 점심 휴식(50~60분 · ¥1,100 초과분만 현장 결제, 미식사 환불 없음) → ~12:45 후반 → ~15:15 라운드 종료.</div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">15:20~</span><span class="step-title">천연 온천 대욕장 → 메인 저녁 식사</span></div>
+              <span class="badge badge-warn">식당 미정</span>
+            </div>
+            <div class="step-desc">클럽하우스 천연 온천 이용 후 귀가·휴식. 골프가 일찍 끝나 가장 여유로운 저녁: 지도리노 사토 에이라쿠소 식사 후 바 반 또는 다이마사, 혹은 시로야마 전망대 + 텐몬칸 + JR 가지키역 복귀 대안(자세한 내용은 저녁·온천 탭 참고).</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Day 3 -->
+    <section class="panel" id="panel-day3" data-panel="day3">
+      <h2 class="print-heading">4. Day 3 · 1/16(토) — 가고시마 다카마키CC 라운드 · 온천 · 저녁</h2>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Day 3 · 1/16(토) 타임라인 — 가고시마 다카마키CC</h3>
+          <span class="badge badge-ok">예약 012d9ca8</span>
+        </div>
+        <div class="timeline">
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">08:50 → 09:20</span><span class="step-title">숙소 출발 · 다카마키CC 도착 및 체크인</span></div>
+              <span class="badge badge-muted">빌라 → 27분</span>
+            </div>
+            <div class="step-desc">30분 전 여유 도착 권장. 연습장 이용 가능, 재킷 규정 없음. (동반자 영문명은 플레이 14일 전 등록 예정)</div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E9%AB%98%E7%89%A7%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%A9%E3%83%96%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E5%A7%B6%E8%89%AF%E5%B8%82%E8%92%B2%E7%94%9F%E7%94%BA%E4%B9%85%E6%9C%AB2489-1" target="_blank" rel="noopener">다카마키CC 구글맵</a>
+              <a class="btn btn-sm" href="tel:0995521603">전화 0995-52-1603</a>
+              <button type="button" class="copy-chip" data-copy="012d9ca8">012d9ca8 <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">10:00 → ~16:00</span><span class="step-title">전반(OUT) 티오프 · 18홀 셀프 → 온천 + 사우나</span></div>
+              <span class="badge badge-ok">1인 ¥14,550 (점심 별도)</span>
+            </div>
+            <div class="step-desc">JLPGA 토너먼트 개최 명문 코스. 카트 내비 장착, 중간 점심 휴식 포함(현장 결제). 해 지기 전(~17:50) 라운드 마무리 후 클럽하우스 온천과 사우나 이용.</div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">저녁 · 21~22시 귀가</span><span class="step-title">마지막 밤 저녁 식사 &amp; 귀국 짐 차량 사전 적재</span></div>
+              <span class="badge badge-warn">익일 06:15 출발</span>
+            </div>
+            <div class="step-desc">기리시마 치쿠산(흑모와규 개별룸) 또는 자 스즈(회·일식) 추천. 다음 날 06:15 체크아웃 출발을 위해 귀가 후 골프백(항공용 커버 장착)·캐리어를 알파드 트렁크에 미리 정리해 두세요.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Day 4 -->
+    <section class="panel" id="panel-day4" data-panel="day4">
+      <h2 class="print-heading">5. Day 4 · 1/17(일) — 가고시마국제GC 조조 9홀 · 반납 · 출국</h2>
+      <div class="callout">
+        <strong>귀국일 현장 주의사항 3가지</strong>
+        1) 가고시마국제GC는 캐디백 싣고 내리기·이동이 셀프이며, 대욕장 탕 없이 샤워만 가능(¥330)합니다.<br>
+        2) 조조 18홀 스루는 현재 만석으로 취소 대기 중이며, 공석 연락이 없으면 기존 9홀(07:00)로 진행합니다.<br>
+        3) 반납 시에는 국제선 앞에 일행과 짐을 먼저 내린 뒤 운전자 1명만 주유→반납→셔틀 복귀하면 빠릅니다.
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Day 4 · 1/17(일) 타임라인 — 가고시마국제GC &amp; 출국</h3>
+          <span class="badge badge-ok">예약 012d9dfb</span>
+        </div>
+        <div class="timeline">
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">06:15 → 06:35</span><span class="step-title">숙소 이른 체크아웃 출발 · 가고시마국제GC 도착</span></div>
+              <span class="badge badge-muted">빌라 → 14분</span>
+            </div>
+            <div class="step-desc">체크아웃 마감(10:00) 전 조기 퇴실(열쇠·비품 확인). 재킷 규정 없음(청바지·티셔츠 불가). 도착 후 캐디백 셀프 하차.</div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%9B%BD%E9%9A%9B%E3%82%B4%E3%83%AB%E3%83%95%E5%80%B6%E6%A5%BD%E9%83%A8%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E5%A7%B6%E8%89%AF%E5%B8%82%E5%8A%A0%E6%B2%BB%E6%9C%A8%E7%94%BA%E5%B0%8F%E5%B1%B1%E7%94%B05732" target="_blank" rel="noopener">가고시마국제GC 구글맵</a>
+              <a class="btn btn-sm" href="tel:0995631101">전화 0995-63-1101</a>
+              <button type="button" class="copy-chip" data-copy="012d9dfb">012d9dfb <span class="copy-tag">복사</span></button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">07:00 → ~09:15</span><span class="step-title">전반(OUT) 조조 9홀 셀프 티오프 → 샤워</span></div>
+              <span class="badge badge-ok">1인 ¥4,980 (샤워 ¥330)</span>
+            </div>
+            <div class="step-desc">전 홀 사쿠라지마 정면 전망 코스. 약 2시간 플레이 후 샤워(탕 없음) 및 정리.</div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">10:00~12:00</span><span class="step-title">브런치 · 기념품 쇼핑 (또는 당일치기 전세 온천)</span></div>
+              <span class="badge badge-warn">자유 선택</span>
+            </div>
+            <div class="step-desc">가지키·공항 주변 브런치(흑돼지의 관 런치 등) 또는 히나타야마 당일치기 전세 온천(1시간) 가능.</div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">12:15 → 12:35</span><span class="step-title">국제선 선하차 → 만땅 주유 → 버젯 공항점 반납</span></div>
+              <span class="badge badge-muted">국제GC → 공항 15분</span>
+            </div>
+            <div class="step-desc">국제선 터미널 앞 일행+짐 하차 → 운전자만 아폴로스테이션 공항앞 주유소에서 만땅 주유(영수증 보관) → 12:35 버젯 반납(계약 마감 13:00) → 무료 송영 셔틀로 국제선 복귀(약 5분).</div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=apollostation%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%89%8DSS%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E6%BA%9D%E8%BE%BA%E7%94%BA%E9%BA%93287-1" target="_blank" rel="noopener">공항앞 주유소 구글맵</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%83%90%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%BB%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%A9%BA%E6%B8%AF%E5%BA%97%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82%E6%BA%9D%E8%BE%BA%E7%94%BA%E9%BA%931377-1" target="_blank" rel="noopener">버젯 공항점 구글맵</a>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-top">
+              <div><span class="time-pill">13:00 → ~15:00</span><span class="step-title">가고시마 공항 국제선 체크인 · 출국</span></div>
+              <span class="badge badge-warn">항공편명 추후 확정</span>
+            </div>
+            <div class="step-desc">수하물 위탁 및 출국 수속. 항공용 골프백 커버 장착 확인.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 저녁 · 온천 -->
+    <section class="panel" id="panel-dining" data-panel="dining">
+      <h2 class="print-heading">6. 저녁 식사 · 전세 온천 후보 (함께 고르기)</h2>
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">저녁 식사 · 이동 동선 추천</h3>
+          <span class="badge badge-muted">국분 중앙 3초메 거점 · 빌라 19분</span>
+        </div>
+        <p class="muted" style="margin:0 0 10px 0;">빌라에서 오가기 편하고 식사 후 도보 이동도 쉬운 국분 중앙 3초메 일대를 중심으로 구성했습니다. (평점은 2026-12-18 타베로그 기준)</p>
+        <div class="action-row" style="margin-bottom: 10px;">
+          <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E5%88%86%E4%B8%AD%E5%A4%AE3%E4%B8%81%E7%9B%AE%20%E9%9C%A7%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener">국분 중앙 3초메 구글맵</a>
+          <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E5%88%86%E5%9F%8E%E5%B1%B1%E5%85%AC%E5%9C%92%20%E9%9C%A7%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener">국분 시로야마 공원 야경</a>
+        </div>
+
+        <div class="grid-3">
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>1/14(목) 도착날</span><span class="badge badge-ok">23시경 픽업</span></div>
+              <div class="place-sub"><strong>저녁:</strong> 오덴노 테노히라 (오뎅·향토요리, 3.53, 17:00~22:00, 일·월 휴) 또는 미야마 혼포 고쿠부점 (토종닭 회·숯불, 3.47, 17:30~22:30)<br><strong>식사 후:</strong> 바 반 (분위기 있는 바, 20:00~02:00, 일 휴)</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%A7%E3%82%93%E3%81%AE%E6%8E%8C%20%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E9%9C%A7%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener">오덴노 테노히라</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%82%84%E3%81%BE%E6%9C%AC%E8%88%97%20%E5%9B%BD%E5%88%86%E5%BA%97" target="_blank" rel="noopener">미야마 혼포</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=BAR%20%E4%B8%87%20%E9%9C%A7%E5%B3%B6%E5%B8%82%E5%9B%BD%E5%88%86%E4%B8%AD%E5%A4%AE" target="_blank" rel="noopener">바 반</a>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>1/15(금) 메인 저녁</span><span class="badge badge-ok">23시경 픽업</span></div>
+              <div class="place-sub"><strong>저녁:</strong> 지도리노 사토 에이라쿠소 (토종닭 숯불구이, <strong>3.74</strong>, 17:00~22:00, 빌라 24분, 혼잡 시 2시간 제한)<br><strong>식사 후:</strong> 바 반 또는 다이마사 (꼬치·향토요리, 3.38, 18:00~23:00, 4명부터 예약)</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%9C%B0%E9%B6%8F%E3%81%AE%E9%87%8C%20%E6%B0%B8%E6%A5%BD%E8%8D%98%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">에이라쿠소</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%94%BF%20%E9%9C%A7%E5%B3%B6%E5%B8%82%E5%9B%BD%E5%88%86%E4%B8%AD%E5%A4%AE" target="_blank" rel="noopener">다이마사</a>
+              <a class="btn btn-sm" href="https://tabelog.com/kagoshima/A4603/A460301/46007597/" target="_blank" rel="noopener">타베로그</a>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>1/16(토) 마지막 밤</span><span class="badge badge-warn">21~22시 귀가</span></div>
+              <div class="place-sub"><strong>저녁:</strong> 기리시마 치쿠산 (흑모와규 야키니쿠, 3.54, 17:00~23:00, 개별룸) 또는 자 스즈 (회·일식, 3.38, 17:30~22:30)<br><strong>식사 후:</strong> 생략하거나 식사처 근처에서 짧게</div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8D%E3%82%8A%E3%81%97%E3%81%BE%E7%95%9C%E7%94%A3%20%E9%9C%A7%E5%B3%B6%E5%B8%82" target="_blank" rel="noopener">기리시마 치쿠산</a>
+              <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%BA%A7%E3%83%BB%E5%AF%BF%E9%88%B4%20%E9%9C%A7%E5%B3%B6%E5%B8%82%E5%9B%BD%E5%88%86%E4%B8%AD%E5%A4%AE" target="_blank" rel="noopener">자 스즈</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">1/15(금) 대안: 가고시마 시내 텐몬칸 + JR 귀가</h3>
+          </div>
+          <p style="margin:0 0 8px 0; font-size:13px;">빌라에서 차로 36분. 시로야마 전망대 야경과 텐몬칸 일대를 여유롭게 둘러본 뒤, 돌아올 때는 JR로 가지키역까지 오면 빌라에서 차로 5분 거리라 편하게 픽업할 수 있는 코스입니다. (자정 무렵까지 열차 운행, 막차 시간은 당일 재확인)</p>
+          <div class="action-row">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%9F%8E%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">시로야마 전망대</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E6%96%87%E9%A4%A8%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">텐몬칸</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%8A%A0%E6%B2%BB%E6%9C%A8%E9%A7%85%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">JR 가지키역</a>
+            <a class="btn btn-sm" href="https://roote.ekispert.net/timetable/train/28936/2561" target="_blank" rel="noopener">가지키역 시간표</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">추가 식사 · 일요일 런치 · 당일 전세 온천</h3>
+          </div>
+          <p style="margin:0 0 8px 0; font-size:13px;"><strong>식사 대안:</strong> 스시야노 야마하치(스시, ~3.61, 목·금·토) · 이치니이산 고쿠부점(흑돼지 샤브, ~3.58) · 구로부타노 야카타(흑돼지의 관, 일요일 런치 15:00 마감).<br><strong>전세 가족탕(차 10~15분):</strong> 빌라에 온천이 없어 필요 시 활용 권장.</p>
+          <div class="action-row">
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E3%81%97%E5%B1%8B%E3%81%AE%E3%82%84%E3%81%BE%E5%85%AB%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">야마하치</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%81%8A%E9%A3%9F%E8%B1%9A%E5%BD%A9%20%E3%81%84%E3%81%A1%E3%81%AB%E3%81%84%E3%81%95%E3%82%93%20%E5%9B%BD%E5%88%86%E5%BA%97" target="_blank" rel="noopener">이치니이산</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E8%B1%9A%E3%81%AE%E9%A4%A8%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">흑돼지의 관</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E9%9C%A7%E5%B3%B6%E7%BE%8E%E4%BA%BA%E3%81%AE%E6%B9%AF%20You%E6%B9%AF%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">온천 비진노유 유유</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E6%95%B0%E5%AF%84%E3%81%AE%E5%AE%BF%20%E9%87%8E%E9%B6%B4%E4%BA%AD%20%E9%B9%BF%E5%85%90%E5%B3%B6" target="_blank" rel="noopener">야카쿠테이</a>
+            <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%B6%E6%97%8F%E6%B9%AF%E4%B8%80%E7%95%AA%20%E3%81%88%E3%81%AB%E3%81%97%20%E9%9C%A7%E5%B3%B6" target="_blank" rel="noopener">에니시 가족탕</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">저녁 식당 예약 현황 (2027.01.14–01.16)</h3>
+          <span class="badge badge-ok">구루나비 실시간 확인</span>
+        </div>
+        <div class="grid-2">
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>구루나비 즉시예약 확인됨</span><span class="badge badge-ok">온라인</span></div>
+              <div class="place-sub" style="display:flex; flex-direction:column; gap:6px; margin-top:4px;">
+                <div><strong>니쿠노 메이몬 쿠로자쿠라</strong><br>1/14~16 <code>17:00~21:00</code> 전 시간대 가능 · <a href="tel:05054878456">050-5487-8456</a></div>
+                <div><strong>미야마 혼포 고쿠부점</strong><br>1/14~16 <code>17:30~21:30</code> 전 시간대 가능 (금요일 좌식 마감, 반개인실·카운터 가능) · <a href="tel:05054922670">050-5492-2670</a></div>
+                <div><strong>유쇼쿠톤사이 이치니이산 고쿠부점</strong><br>온라인은 1/14~16 <code>17:00</code>만 열림 (<code>17:15~21:00</code> 전화 문의 필요) · <a href="tel:05054895086">050-5489-5086</a> / <a href="tel:0995488123">0995-48-8123</a></div>
+              </div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-primary btn-sm" href="https://r.gnavi.co.jp/plan/rayw3ne00000/plan-reserve/plan/plan_list/" target="_blank" rel="noopener">쿠로자쿠라 예약</a>
+              <a class="btn btn-sm" href="https://r.gnavi.co.jp/plan/kmsufr480000/plan-reserve/plan/plan_list/" target="_blank" rel="noopener">미야마 혼포 예약</a>
+              <a class="btn btn-sm" href="https://r.gnavi.co.jp/plan/ha9scu0n0000/plan-reserve/plan/plan_list/" target="_blank" rel="noopener">이치니이산 예약</a>
+            </div>
+          </div>
+
+          <div class="place-item">
+            <div>
+              <div class="place-title"><span>타베로그 · 웹폼 · 전화 후보</span><span class="badge badge-muted">별도 확인</span></div>
+              <div class="place-sub" style="display:flex; flex-direction:column; gap:6px; margin-top:4px;">
+                <div><strong>지도리노 사토 에이라쿠소</strong><br>공식 웹예약→타베로그 연동 (접속 차단으로 잔여석 미확인) · <a href="tel:0995423210">0995-42-3210</a></div>
+                <div><strong>자 스즈</strong><br>공식 웹 예약 문의폼 · <a href="tel:0995459595">0995-45-9595</a></div>
+                <div><strong>기리시마 치쿠산 하나레</strong><br>15시 이후 전화 예약 · <a href="tel:0995568702">0995-56-8702</a></div>
+                <div><strong>1/14(목) 휴무</strong><br>야키니쿠 주보 와키모토, 우나기노 오가타, 다이마사 (금·토 영업, 4명부터 예약)</div>
+              </div>
+            </div>
+            <div class="action-row">
+              <a class="btn btn-sm" href="https://tabelog.com/kagoshima/A4603/A460301/46007597/" target="_blank" rel="noopener">에이라쿠소 타베로그</a>
+              <a class="btn btn-sm" href="https://the-jyurin.com/reserve" target="_blank" rel="noopener">자 스즈 예약폼</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 체크리스트 -->
+    <section class="panel" id="panel-checklist" data-panel="checklist">
+      <h2 class="print-heading">7. 출발 전 체크리스트 · 마감일 · 미정 항목</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">필수 지참물 (체크 상태 브라우저 저장)</h3>
+          </div>
+          <ul class="check-list">
+            <li><label class="check-item"><input type="checkbox" data-check="passport"><span><strong>여권 원본</strong> (항공 출입국 및 골프장·면세 확인용)</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="idp"><span><strong>한국 운전면허증 원본 + 국제운전면허증 원본</strong> (제네바 협약 B등급, 운전자 전원 필수)</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="card"><span><strong>신용카드</strong> (버젯 렌터카·골프장 현장 결제용 — 알파드급은 카드 결제 필수)</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="bagcover"><span><strong>항공용 골프백 커버</strong> + 골프화·여벌 장갑·방한/우천 대비 바람막이</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="clothes"><span><strong>골프 복장 확인</strong> (전 골프장 재킷 규정 없음 · 단 청바지·티셔츠·슬리퍼 불가)</span></label></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">출발 전 일정·예약 관리 항목</h3>
+          </div>
+          <div class="kv-list" style="margin-bottom: 12px;">
+            <div><div class="kv-label">렌터카 무료 취소</div><div class="kv-value">1/7(목)까지 (이후 20%~)</div></div>
+            <div><div class="kv-label">1/16 다카마키CC 무료 취소</div><div class="kv-value">1/8(금)까지 (1/9~ 팀 ¥5,000)</div></div>
+            <div><div class="kv-label">1/17 국제GC 무료 취소</div><div class="kv-value">1/9(토)까지 (1/10~ 팀 ¥5,000)</div></div>
+            <div><div class="kv-label">1/15 공항36CC 취소료</div><div class="kv-value">없음 (전날 온라인 취소)</div></div>
+          </div>
+          <ul class="check-list">
+            <li><label class="check-item"><input type="checkbox" data-check="return-flight"><span><strong>오는 편 항공권 확정(1/17 15시경)</strong> → 렌터카 메시지함 추가 공유</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="dinners"><span><strong>저녁 식당 3일(1/14~16) + 1/17 브런치 선정</strong> → 사전 예약 진행</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="companions"><span><strong>동반자 영문명 등록</strong> (1/15 공항36 완료 · 1/16·17은 14일 전 안내 시 등록)</span></label></li>
+            <li><label class="check-item"><input type="checkbox" data-check="through18"><span><strong>1/17 국제GC 조조 18홀 스루 대기</strong> (빈자리 알림 없으면 9홀 진행)</span></label></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      var wrap = document.getElementById('app');
+      var tabButtons = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+      var toggleAllBtn = document.getElementById('toggleAllBtn');
+      var printBtn = document.getElementById('printBtn');
+      var copyButtons = Array.prototype.slice.call(document.querySelectorAll('[data-copy]'));
+      var checkboxes = Array.prototype.slice.call(document.querySelectorAll('[data-check]'));
+
+      function setActiveTab(name) {
+        if (wrap.classList.contains('show-all')) {
+          wrap.classList.remove('show-all');
+          toggleAllBtn.setAttribute('aria-pressed', 'false');
+          toggleAllBtn.textContent = '전체 펼치기';
+        }
+        tabButtons.forEach(function (btn) {
+          var selected = btn.getAttribute('data-tab') === name;
+          btn.setAttribute('aria-selected', selected ? 'true' : 'false');
+        });
+        panels.forEach(function (panel) {
+          panel.classList.toggle('active', panel.getAttribute('data-panel') === name);
+        });
+      }
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setActiveTab(btn.getAttribute('data-tab'));
+        });
+      });
+
+      toggleAllBtn.addEventListener('click', function () {
+        var next = !wrap.classList.contains('show-all');
+        wrap.classList.toggle('show-all', next);
+        toggleAllBtn.setAttribute('aria-pressed', next ? 'true' : 'false');
+        toggleAllBtn.textContent = next ? '탭으로 보기' : '전체 펼치기';
+      });
+
+      printBtn.addEventListener('click', function () {
+        window.print();
+      });
+
+      function copyText(text, btn) {
+        var tag = btn.querySelector('.copy-tag');
+        var original = tag ? tag.textContent : '';
+        function showCopied() {
+          if (tag) {
+            tag.textContent = '복사됨';
+            setTimeout(function () { tag.textContent = original; }, 1400);
+          }
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(showCopied).catch(function () {
+            fallbackCopy(text, showCopied);
+          });
+        } else {
+          fallbackCopy(text, showCopied);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          onDone();
+        } catch (e) {
+          // ignore sandbox clipboard errors
+        }
+      }
+
+      copyButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          copyText(btn.getAttribute('data-copy') || '', btn);
+        });
+      });
+
+      var storageKey = 'kagoshima_trip_checks_v1';
+      var saved = {};
+      try {
+        var raw = localStorage.getItem(storageKey);
+        if (raw) saved = JSON.parse(raw) || {};
+      } catch (e) {
+        saved = {};
+      }
+
+      checkboxes.forEach(function (box) {
+        var key = box.getAttribute('data-check');
+        var label = box.closest('.check-item');
+        if (key && saved[key]) {
+          box.checked = true;
+          if (label) label.classList.add('checked');
+        }
+        box.addEventListener('change', function () {
+          if (label) label.classList.toggle('checked', box.checked);
+          if (key) {
+            saved[key] = box.checked;
+            try {
+              localStorage.setItem(storageKey, JSON.stringify(saved));
+            } catch (e) {
+              // ignore storage quota or sandbox errors
+            }
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
